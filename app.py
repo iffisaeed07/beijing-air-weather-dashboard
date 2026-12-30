@@ -46,7 +46,7 @@ def reset_filters():
     for key in list(st.session_state):
         if key.startswith("filter_"):
             del st.session_state[key]
-
+    st.session_state["filter_station"] = "All stations"
 
 with st.sidebar:
     st.header("Explore the data")
