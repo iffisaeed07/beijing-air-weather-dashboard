@@ -98,7 +98,6 @@ dashboard_project/
 ├── requirements.txt           Python dependencies
 ├── .streamlit/config.toml      Consistent dashboard theme
 ├── README.md                  Installation, source and findings
-├── VIVA_GUIDE.md               Demo outline and viva practice
 └── test_dashboard.py           Local data, chart and UI checks
 ```
 
